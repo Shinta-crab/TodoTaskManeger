@@ -24,7 +24,7 @@ const EXCEL_PATH = path.join(process.cwd(), "tasks.xlsx");
 
 // Default Notification settings
 const defaultSettings: NotificationSettings = {
-  email: "skani1117@gmail.com",
+  email: "******@gmail.com",
   alertOneWeek: true,
   alertThreeDays: true,
   alertOneDay: true,
@@ -183,7 +183,7 @@ function loadFromExcel(): AppDataState {
         {
           id: "log-demo-1",
           timestamp: new Date().toISOString(),
-          email: "skani1117@gmail.com",
+          email: "******@gmail.com",
           taskTitle: "クリニックの診察スケジュール確認＆電話予約",
           taskType: "Subtask",
           daysBefore: 1,

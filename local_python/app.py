@@ -109,7 +109,7 @@ def load_from_excel():
             "epics": [],
             "subtasks": [],
             "settings": {
-                "email": "skani1117@gmail.com",
+                "email": "****@gmail.com",
                 "alertOneWeek": True,
                 "alertThreeDays": True,
                 "alertOneDay": True
@@ -153,7 +153,7 @@ def load_from_excel():
 
         # Settings
         settings = {
-            "email": "skani1117@gmail.com",
+            "email": "****@gmail.com",
             "alertOneWeek": True,
             "alertThreeDays": True,
             "alertOneDay": True
@@ -163,7 +163,7 @@ def load_from_excel():
             if not df.empty:
                 row = df.iloc[0]
                 settings = {
-                    "email": str(row.get("通知用メールアドレス", row.get("Notification Email", "skani1117@gmail.com"))),
+                    "email": str(row.get("通知用メールアドレス", row.get("Notification Email", "****@gmail.com"))),
                     "alertOneWeek": str(row.get("1週間前通知", row.get("Alert One Week", "ON"))) in ["ON", "True", "true", "yes"],
                     "alertThreeDays": str(row.get("3日前通知", row.get("Alert Three Days", "ON"))) in ["ON", "True", "true", "yes"],
                     "alertOneDay": str(row.get("1日前通知", row.get("Alert One Day", "ON"))) in ["ON", "True", "true", "yes"]
@@ -345,7 +345,7 @@ def check_notifications():
     new_logs = []
     trigger_count = 0
 
-    to_email = settings.get("email", "skani1117@gmail.com")
+    to_email = settings.get("email", "*****@gmail.com")
     alert_1w = settings.get("alertOneWeek", True)
     alert_3d = settings.get("alertThreeDays", True)
     alert_1d = settings.get("alertOneDay", True)
