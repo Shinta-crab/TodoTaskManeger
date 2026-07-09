@@ -21,6 +21,14 @@ export function NotificationCenter({ settings, logs, onSaveSettings, onTriggerSc
   const [alertThreeDays, setAlertThreeDays] = useState(settings.alertThreeDays);
   const [alertOneDay, setAlertOneDay] = useState(settings.alertOneDay);
 
+  // Sync prop changes (such as when fetched from server) to local inputs
+  React.useEffect(() => {
+    setEmail(settings.email);
+    setAlertOneWeek(settings.alertOneWeek);
+    setAlertThreeDays(settings.alertThreeDays);
+    setAlertOneDay(settings.alertOneDay);
+  }, [settings]);
+
   const [isSaving, setIsSaving] = useState(false);
   const [saveSuccess, setSaveSuccess] = useState(false);
   const [isScanning, setIsScanning] = useState(false);

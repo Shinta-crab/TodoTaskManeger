@@ -18,7 +18,7 @@ export default function App() {
   const [epics, setEpics] = useState<TaskEpic[]>([]);
   const [subtasks, setSubtasks] = useState<TaskSubtask[]>([]);
   const [settings, setSettings] = useState<NotificationSettings>({
-    email: "*****@gmail.com",
+    email: "user@example.com",
     alertOneWeek: true,
     alertThreeDays: true,
     alertOneDay: true
