@@ -1,0 +1,6 @@
+{
+  "name": "タスク細分化＆ガントチャート管理 (Gantt Task Decomposer)",
+  "description": "タスクを大項目・小項目に自動細分化し、ガントチャートで期限を一目で把握できるタスク管理アプリ。Excelでのデータ管理・同期、自動メール通知、GeminiによるAI細分化提案を搭載。ローカル実行用Pythonコード同梱。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
